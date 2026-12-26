@@ -354,7 +354,7 @@ msgid "All"
 msgstr "Все"
 
 msgid "All Snapshots"
-msgstr "Все снапшоты"
+msgstr "Все снимки"
 
 msgid "All packages will be upgraded. Do you want to proceed?"
 msgstr "Все пакеты будут обновлены. Вы хотите продолжить?"
@@ -3138,7 +3138,7 @@ msgid "Slovenia"
 msgstr "Словения"
 
 msgid "Snapshots"
-msgstr "Снапшоты"
+msgstr "Снимки"
 
 msgid "Software"
 msgstr "Программное обеспечение"

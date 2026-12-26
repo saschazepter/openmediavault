@@ -1,5 +1,6 @@
 openmediavault (8.9.6-1) stable; urgency=medium
 
+  * Update i18n files.
   * Issue #2380: Reduce disk reads when listing and cleaning up Btrfs
     snapshots. Sleeping disks can still wake up, e.g. if expired
     snapshots have to be deleted. When this happens can be influenced
