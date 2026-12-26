@@ -21,6 +21,12 @@ server {
     index index.html;
     autoindex off;
     server_tokens off;
+    # Prevent global filters from modifying the scripts and styles, otherwise
+    # the browser blocks them (subresource integrity). The unused MIME type
+    # replaces the inherited ones, nginx always adds `text/html`.
+    sub_filter_types application/x-unused;
+    addition_types application/x-unused;
+    ssi_types application/x-unused;
     sendfile on;
     http2 {{ http2_enabled | to_bool | yesno('on,off') }};
     large_client_header_buffers 4 32k;
