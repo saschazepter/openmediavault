@@ -36,6 +36,7 @@ restart_nginx_service:
     - require:
       - cmd: test_nginx_service_config
     - watch:
+      - file: configure_nginx_headers
       - file: configure_nginx_site_webgui
       - file: configure_nginx_security
 
